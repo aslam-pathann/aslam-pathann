@@ -4,7 +4,7 @@
 
 ## `01` Research notes
 
-I’m **Aslam**, a bug bounty hunter from Gujarat. I study how web apps and APIs handle access, account recovery and sessions.
+I’m **Pathan Aslam**, a bug bounty hunter from Gujarat. I study how web apps and APIs handle access, account recovery and sessions.
 
 <details>
 <summary title="Click to read my research notes"><strong>What happens to a signed-in device after a password reset?</strong></summary>
