@@ -3,7 +3,7 @@
 <text x="46" y="61" font-size="19" letter-spacing="2">&gt;_ 0xaslam_xploit  /  whoami</text>
 <text x="42" y="158" font-family="Arial,sans-serif" font-size="79" font-weight="bold" letter-spacing="-3" fill="white" clip-path="url(#type)">Pathan <tspan fill="#baff42">Aslam</tspan></text>
 <text x="47" y="209" font-size="24" fill="#ccdadf">Bug Hunter · Web &amp; API Security</text>
-<path d="M48 259h42" stroke="#baff42" stroke-width="4"/><text x="106" y="265" font-size="16" letter-spacing="3">BHAVNAGAR  /  INDIA</text>
+<path d="M48 259h42" stroke="#baff42" stroke-width="4"/><text x="106" y="265" font-size="16" letter-spacing="3"> </text>
 <defs>
 <clipPath id="planet"><circle r="124"/></clipPath>
 <radialGradient id="ocean" cx="33%" cy="31%" r="72%"><stop stop-color="#155960"/><stop offset="1" stop-color="#03131e"/></radialGradient>
