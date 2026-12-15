@@ -1,4 +1,4 @@
-<img src="./signal.svg" width="100%" alt="Pathan Aslam · Animated circuit beetle · Bug Hunter and Web & API Security Researcher · Bhavnagar, India" />
+<img src="./signal.svg" width="100%" alt="Pathan Aslam · Animated circuit beetle · Bug Hunter and Web & API Security Researcher ·" />
 
 <p align="center"><a href="https://aslam-pathann.github.io/" title="Explore my security research"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-142127?style=for-the-badge&logo=githubpages&logoColor=BAFF42" /></a> <a href="https://www.linkedin.com/in/aslam-pathan/" title="Connect with Aslam on LinkedIn"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-142127?style=for-the-badge&logo=linkedin&logoColor=BAFF42" /></a> <a href="https://youtube.com/@pathanaslam1280" title="Watch my cybersecurity videos"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-142127?style=for-the-badge&logo=youtube&logoColor=BAFF42" /></a> <a href="mailto:pathanaslam1280@gmail.com" title="Email me about a collaboration"><img alt="Email" src="https://img.shields.io/badge/Email-142127?style=for-the-badge&logo=gmail&logoColor=BAFF42" /></a></p>
 
